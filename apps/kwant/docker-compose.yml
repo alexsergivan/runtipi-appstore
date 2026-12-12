@@ -1,0 +1,16 @@
+services:
+  kwant:
+    image: ghcr.io/alexsergivan/kwnt:0.12.6
+    container_name: kwant
+    init: true
+    environment:
+      - KWNT_API_TOKEN=${KWANT_SIGNIN_TOKEN}
+      - KWNT_SIGNIN_HINT=Use the Sign-in token shown in this app's settings in Runtipi.
+    volumes:
+      - ${APP_DATA_DIR}/data:/data
+    x-runtipi:
+      is_main: true
+      internal_port: 8799
+
+x-runtipi:
+  schema_version: 2
