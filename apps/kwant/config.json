@@ -1,0 +1,40 @@
+{
+  "$schema": "../app-info-schema.json",
+  "name": "kwant",
+  "available": true,
+  "exposable": true,
+  "port": 8799,
+  "id": "kwant",
+  "tipi_version": 1,
+  "version": "0.12.6",
+  "categories": [
+    "ai",
+    "automation"
+  ],
+  "description": "kwant is an open-source, self-hosted team of AI bots. They share chats, hand work to each other with an @mention, run on a schedule and ask before risky steps, and a task only counts as done once kwant has run the check itself. Add an AI account you already have (an API key, a Claude, Codex or Grok sign-in, or your own OpenAI- or Anthropic-compatible server) in the app and ask your first question.",
+  "short_desc": "Your own team of AI bots that check each other's work",
+  "author": "alexsergivan",
+  "source": "https://github.com/alexsergivan/kwant",
+  "website": "https://kwant.si",
+  "form_fields": [
+    {
+      "type": "random",
+      "label": "Sign-in token",
+      "hint": "Paste this token on kwant's sign-in screen the first time you open it. The browser then stays signed in for a year.",
+      "env_variable": "KWANT_SIGNIN_TOKEN",
+      "encoding": "hex",
+      "min": 32,
+      "max": 32
+    }
+  ],
+  "dynamic_config": true,
+  "supported_architectures": [
+    "arm64",
+    "amd64"
+  ],
+  "uid": 10001,
+  "gid": 10001,
+  "created_at": 1797033600000,
+  "updated_at": 1797033600000,
+  "min_tipi_version": "4.5.0"
+}
