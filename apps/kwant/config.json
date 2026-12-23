@@ -6,7 +6,7 @@
   "port": 8799,
   "id": "kwant",
   "tipi_version": 1,
-  "version": "0.12.6",
+  "version": "0.12.36",
   "categories": [
     "ai",
     "automation"
@@ -35,6 +35,6 @@
   "uid": 10001,
   "gid": 10001,
   "created_at": 1797033600000,
-  "updated_at": 1797033600000,
+  "updated_at": 1798038056697,
   "min_tipi_version": "4.5.0"
 }

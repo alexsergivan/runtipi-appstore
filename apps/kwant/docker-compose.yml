@@ -1,6 +1,6 @@
 services:
   kwant:
-    image: ghcr.io/alexsergivan/kwnt:0.12.6
+    image: ghcr.io/alexsergivan/kwnt:0.12.36
     container_name: kwant
     init: true
     environment:
